@@ -1,5 +1,11 @@
 # assistant-stream
 
+## 0.3.61
+
+### Patch Changes
+
+- [#11157](https://github.com/assistant-ui/assistant-ui/pull/11157) [`1063384`](https://github.com/assistant-ui/assistant-ui/commit/1063384d52dbe1970d84205a07c7e3d5545df81d) - `SSEEventDecoder.flush()` no longer returns an empty event on a later call after it rejected the trailing line for exceeding `maxEventLength`. ([@Kinfe123](https://github.com/Kinfe123))
+
 ## 0.3.60
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # assistant-cloud
 
+## 0.3.3
+
+### Patch Changes
+
+- [#11299](https://github.com/assistant-ui/assistant-ui/pull/11299) [`e8bea9c`](https://github.com/assistant-ui/assistant-ui/commit/e8bea9c6ce779c98f02de1c19d505400b6de8088) - A listed thread run whose `heartbeat_interval_ms` is present but malformed (not a positive finite number) now fails decoding with a `CloudResponseError`, like the other run fields, instead of silently dropping the interval and falling back to the default stale window. Runs from servers that do not report the interval still decode without it. ([@jimmyallinai](https://github.com/jimmyallinai))
+- Updated dependencies [[`1063384`](https://github.com/assistant-ui/assistant-ui/commit/1063384d52dbe1970d84205a07c7e3d5545df81d)]:
+  - assistant-stream@0.3.61
+
 ## 0.3.2
 
 ### Patch Changes

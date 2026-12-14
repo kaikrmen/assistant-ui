@@ -1,5 +1,14 @@
 # @assistant-ui/core
 
+## 0.3.42
+
+### Patch Changes
+
+- [#11156](https://github.com/assistant-ui/assistant-ui/pull/11156) [`c2d87df`](https://github.com/assistant-ui/assistant-ui/commit/c2d87df206498ef6864d5502cba496e81e40af36) - Deleting the head message with a replacement on another branch now selects that branch, so deleting the new head afterwards falls back to the right sibling. ([@Kinfe123](https://github.com/Kinfe123))
+- Updated dependencies [[`e8bea9c`](https://github.com/assistant-ui/assistant-ui/commit/e8bea9c6ce779c98f02de1c19d505400b6de8088), [`1063384`](https://github.com/assistant-ui/assistant-ui/commit/1063384d52dbe1970d84205a07c7e3d5545df81d)]:
+  - assistant-cloud@0.3.3
+  - assistant-stream@0.3.61
+
 ## 0.3.41
 
 ### Patch Changes

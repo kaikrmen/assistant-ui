@@ -1,5 +1,14 @@
 # @assistant-ui/eve
 
+## 0.0.31
+
+### Patch Changes
+
+- [#11314](https://github.com/assistant-ui/assistant-ui/pull/11314) [`5a16112`](https://github.com/assistant-ui/assistant-ui/commit/5a16112df976c8c402090ae2ab0b7866eae80751) - Preserve running status on active Eve streaming replies when a queued follow-up follows them, and allow sibling tool approval answers to dispatch concurrently while keeping subsequent sends and refetches serialized behind turn settlement. ([@okisdev](https://github.com/okisdev))
+- Updated dependencies [[`e8bea9c`](https://github.com/assistant-ui/assistant-ui/commit/e8bea9c6ce779c98f02de1c19d505400b6de8088), [`c2d87df`](https://github.com/assistant-ui/assistant-ui/commit/c2d87df206498ef6864d5502cba496e81e40af36)]:
+  - assistant-cloud@0.3.3
+  - @assistant-ui/core@0.3.42
+
 ## 0.0.30
 
 ### Patch Changes

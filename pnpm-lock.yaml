@@ -406,7 +406,7 @@ importers:
   apps/checkout-worker:
     dependencies:
       '@assistant-ui/tap':
-        specifier: ^0.9.28
+        specifier: ^0.9.29
         version: link:../../packages/tap
       '@statewire/cloudflare':
         specifier: ^0.9.0
@@ -4846,10 +4846,10 @@ importers:
         specifier: ^2.12.1
         version: 2.12.1(@modelcontextprotocol/server@2.4.0)(zod@4.6.7)
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
     devDependencies:
       '@assistant-ui/store':
@@ -5082,7 +5082,7 @@ importers:
   packages/cloud:
     dependencies:
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
     devDependencies:
       '@assistant-ui/x-buildutils':
@@ -5128,10 +5128,10 @@ importers:
   packages/core:
     dependencies:
       assistant-cloud:
-        specifier: ^0.3.2
+        specifier: ^0.3.3
         version: link:../cloud
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
       nanoid:
         specifier: ^6.0.2
@@ -5287,7 +5287,7 @@ importers:
   packages/eve:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/tap':
         specifier: workspace:^
@@ -5440,7 +5440,7 @@ importers:
         specifier: ^7.0.15
         version: 7.0.15
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
     devDependencies:
       '@assistant-ui/react':
@@ -5644,19 +5644,19 @@ importers:
   packages/react:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.40
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26
         version: link:../store
       '@assistant-ui/tap':
-        specifier: ^0.9.28
+        specifier: ^0.9.29
         version: link:../tap
       assistant-cloud:
-        specifier: ^0.3.1
+        specifier: ^0.3.3
         version: link:../cloud
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
       radix-ui:
         specifier: ^1.8.2
@@ -6146,7 +6146,7 @@ importers:
   packages/react-ink-markdown:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/tap':
         specifier: workspace:^
@@ -6519,7 +6519,7 @@ importers:
   packages/react-opencode:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.40
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/tap':
         specifier: workspace:^
@@ -6580,7 +6580,7 @@ importers:
         specifier: '*'
         version: link:../cloud
       assistant-stream:
-        specifier: ^0.3.60
+        specifier: ^0.3.61
         version: link:../assistant-stream
     devDependencies:
       '@assistant-ui/react':
@@ -7007,13 +7007,13 @@ importers:
   packages/solid:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26
         version: link:../store
       '@assistant-ui/tap':
-        specifier: ^0.9.28
+        specifier: ^0.9.29
         version: link:../tap
     devDependencies:
       '@assistant-ui/x-buildutils':
@@ -7074,13 +7074,13 @@ importers:
   packages/svelte:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26
         version: link:../store
       '@assistant-ui/tap':
-        specifier: ^0.9.28
+        specifier: ^0.9.29
         version: link:../tap
     devDependencies:
       '@assistant-ui/x-buildutils':
@@ -7410,7 +7410,7 @@ importers:
   packages/vscode:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.39
+        specifier: ^0.3.42
         version: link:../core
     devDependencies:
       '@assistant-ui/store':
@@ -7456,13 +7456,13 @@ importers:
   packages/vue:
     dependencies:
       '@assistant-ui/core':
-        specifier: ^0.3.41
+        specifier: ^0.3.42
         version: link:../core
       '@assistant-ui/store':
         specifier: ^0.3.26
         version: link:../store
       '@assistant-ui/tap':
-        specifier: ^0.9.28
+        specifier: ^0.9.29
         version: link:../tap
     devDependencies:
       '@assistant-ui/x-buildutils':

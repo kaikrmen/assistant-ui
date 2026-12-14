@@ -1,5 +1,16 @@
 # @assistant-ui/react
 
+## 0.15.41
+
+### Patch Changes
+
+- [#11270](https://github.com/assistant-ui/assistant-ui/pull/11270) [`c75a474`](https://github.com/assistant-ui/assistant-ui/commit/c75a4746c433524741aa96f540d317036c5ce6c8) - Guard composer autofocus on mount and re-enable when focus is elsewhere. ([@rupic-app](https://github.com/apps/rupic-app))
+- Updated dependencies [[`e8bea9c`](https://github.com/assistant-ui/assistant-ui/commit/e8bea9c6ce779c98f02de1c19d505400b6de8088), [`c2d87df`](https://github.com/assistant-ui/assistant-ui/commit/c2d87df206498ef6864d5502cba496e81e40af36), [`1063384`](https://github.com/assistant-ui/assistant-ui/commit/1063384d52dbe1970d84205a07c7e3d5545df81d), [`a0be4e9`](https://github.com/assistant-ui/assistant-ui/commit/a0be4e9bc5fb1f1ff2a210589c994e9ddd9d6a5b)]:
+  - assistant-cloud@0.3.3
+  - @assistant-ui/core@0.3.42
+  - assistant-stream@0.3.61
+  - @assistant-ui/tap@0.9.29
+
 ## 0.15.40
 
 ### Patch Changes
